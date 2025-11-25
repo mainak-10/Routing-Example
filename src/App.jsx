@@ -11,6 +11,7 @@ import Men from './pages/Men'
 import Women from './pages/Women'
 import Kid from './pages/Kid'
 import NavBar2 from './components/NavBar2'
+import Footer from './components/Footer'
 const App = () => {
   return (
     <>
@@ -32,6 +33,7 @@ const App = () => {
         <Route />
 
       </Routes>
+      <Footer/>
     </>
   )
 }
